@@ -74,6 +74,7 @@
 | Project | What it does | Live |
 |---|---|---|
 | **Portfolio** | Interactive sketchbook portfolio — scratch-reveal portrait, draggable stickers, anime.js physics | [Live](https://muqeeth.wedevit.in/) |
+| **ilm.** | Browser extension that downloads Google Classroom attachments in original format | [Live](https://getilm.vercel.app) |
 | **ProjectCase** | Text manipulation lab with easter eggs and experimental transformations | [Live](https://textify.wedevit.in/) |
 | **Waqt** | Minimal time-tracking tool built for deep focus | [Live](https://waqt-rho.vercel.app/) |
 | **FixIt** | Debugging companion — find the bug, fix the vibe | [Live](https://letsfixindia.com/) |
