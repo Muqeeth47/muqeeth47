@@ -73,12 +73,12 @@
 
 | Project | What it does | Live |
 |---|---|---|
-| **Portfolio** | Interactive sketchbook portfolio — scratch-reveal portrait, draggable stickers, anime.js physics | [Live](https://muqeeth.wedevit.in/) |
-| **ilm.** | Browser extension that downloads Google Classroom attachments in original format | [Live](https://getilm.vercel.app) |
-| **ProjectCase** | Text manipulation lab with easter eggs and experimental transformations | [Live](https://textify.wedevit.in/) |
-| **Waqt** | Minimal time-tracking tool built for deep focus | [Live](https://waqt-rho.vercel.app/) |
-| **FixIt** | Debugging companion — find the bug, fix the vibe | [Live](https://letsfixindia.com/) |
-| **wedevit.in** | Dev studio and project showcase platform | [Live](https://wedevit.in) |
+| **Portfolio** | Interactive sketchbook portfolio — scratch-reveal, draggable stickers, physics | [Live](https://muqeeth.wedevit.in/) |
+| **ilm.** | Browser extension to download Google Classroom files in original format | [Live](https://getilm.vercel.app) |
+| **ProjectCase** | Text manipulation lab with experimental transformations | [Live](https://textify.wedevit.in/) |
+| **Waqt** | Minimal time-tracking tool for deep focus | [Live](https://waqt-rho.vercel.app/) |
+| **FixIt** | Live civic issue resolver with municipal dashboard and AI analysis | [Live](https://letsfixindia.com/) |
+| **wedevit.in** | Company portfolio website | [Live](https://wedevit.in) |
 
 ---
 
